@@ -1,2 +1,2 @@
-# A-Mathematical-Study-of-OEIS-A401198
+# oeis-A401198-detailed-notes
 Notes, derivations, and detailed mathematical proofs related to OEIS sequence A401198.
